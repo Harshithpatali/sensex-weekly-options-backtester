@@ -2,10 +2,10 @@
   "status": "holdout_evaluated",
   "dataset": {
     "status": "ok",
-    "rows": 4377,
-    "entry_sessions": 740,
+    "rows": 4383,
+    "entry_sessions": 741,
     "date_start": "2023-05-17",
-    "date_end": "2026-11-25",
+    "date_end": "2026-11-26",
     "feature_count": 56,
     "features": [
       "ret_1",
@@ -72,8 +72,8 @@
       "OTM1"
     ],
     "side_counts": {
-      "PE": 2194,
-      "CE": 2183
+      "PE": 2197,
+      "CE": 2186
     },
     "target": "net option P&L after estimated costs > 0",
     "signal_timing": "all index, option-chain and model-derived Greek predictors are from the prior completed SENSEX session",
@@ -94,24 +94,24 @@
     "validation_start": "2025-12-29",
     "validation_end": "2026-06-12",
     "holdout_start": "2026-06-16",
-    "holdout_end": "2026-11-25"
+    "holdout_end": "2026-11-26"
   },
   "split_rows": {
     "train": 3039,
     "validation": 660,
-    "holdout": 666
+    "holdout": 672
   },
   "holdout_classification": {
-    "n": 666,
-    "positive_rate_pct": 40.09,
-    "accuracy_at_0_5": 0.5075,
+    "n": 672,
+    "positive_rate_pct": 40.179,
+    "accuracy_at_0_5": 0.5074,
     "precision_at_0_5": 0.4032,
-    "recall_at_0_5": 0.4757,
-    "brier_score": 0.25539,
-    "roc_auc": 0.4945,
-    "pr_auc": 0.4142,
-    "pr_auc_baseline": 0.4009,
-    "pr_auc_lift_vs_prevalence": 1.0332
+    "recall_at_0_5": 0.4704,
+    "brier_score": 0.25552,
+    "roc_auc": 0.4923,
+    "pr_auc": 0.4139,
+    "pr_auc_baseline": 0.4018,
+    "pr_auc_lift_vs_prevalence": 1.0302
   },
   "holdout_strategy": {
     "threshold": 0.6,
@@ -125,7 +125,7 @@
     "median_return_pct": -22.7171,
     "max_drawdown_pnl": -46057.03,
     "max_drawdown_return_pct": -99.842,
-    "sharpe_annualized": 0.7864
+    "sharpe_annualized": 0.7829
   },
   "holdout_selection": "At most one highest-probability candidate per entry session; one-session holding period; no overlapping positions.",
   "drawdown_basis": "compounded premium-return index, base 100; per-trade loss floored at -100%; not a cash-account return",
