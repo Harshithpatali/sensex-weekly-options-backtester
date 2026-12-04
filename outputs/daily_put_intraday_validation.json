@@ -5,51 +5,51 @@
   "matched_sessions": 38,
   "training_sessions": 26,
   "validation_sessions": 12,
-  "training_start": "2026-10-05",
-  "training_end": "2026-11-11",
-  "validation_start": "2026-11-12",
-  "validation_end": "2026-11-30",
+  "training_start": "2026-10-06",
+  "training_end": "2026-11-12",
+  "validation_start": "2026-11-13",
+  "validation_end": "2026-12-01",
   "training_median_range_pct": 1.21361,
   "threshold_fitted_on": "training sessions only",
   "validation_metrics": [
     {
       "rule": "Baseline \u2014 every ATM Put",
       "trades": 12,
-      "net_pnl": -47962.59,
+      "net_pnl": -31344.66,
       "win_rate_pct": 33.33,
-      "profit_factor": 0.3417,
-      "expectancy": -3996.88,
+      "profit_factor": 0.5698,
+      "expectancy": -2612.06,
       "median_trade_pnl": -1968.43,
       "max_drawdown": -49346.41,
-      "best_trade": 12181.43,
+      "best_trade": 18001.75,
       "worst_trade": -25736.59,
-      "top3_wins_share_pct": null
+      "top3_wins_share_pct": NaN
     },
     {
       "rule": "Bearish session",
-      "trades": 5,
-      "net_pnl": -54355.23,
-      "win_rate_pct": 20.0,
-      "profit_factor": 0.1504,
-      "expectancy": -10871.05,
-      "median_trade_pnl": -11690.65,
+      "trades": 6,
+      "net_pnl": -36353.48,
+      "win_rate_pct": 33.33,
+      "profit_factor": 0.4318,
+      "expectancy": -6058.91,
+      "median_trade_pnl": -9400.47,
       "max_drawdown": -54355.23,
-      "best_trade": 9623.81,
+      "best_trade": 18001.75,
       "worst_trade": -25736.59,
-      "top3_wins_share_pct": null
+      "top3_wins_share_pct": NaN
     },
     {
       "rule": "Close below intraday mean",
-      "trades": 6,
-      "net_pnl": -60427.08,
-      "win_rate_pct": 16.67,
-      "profit_factor": 0.0224,
-      "expectancy": -10071.18,
-      "median_trade_pnl": -7974.18,
+      "trades": 5,
+      "net_pnl": -61810.9,
+      "win_rate_pct": 0.0,
+      "profit_factor": 0.0,
+      "expectancy": -12362.18,
+      "median_trade_pnl": -11690.65,
       "max_drawdown": -61810.9,
-      "best_trade": 1383.82,
+      "best_trade": -684.43,
       "worst_trade": -25736.59,
-      "top3_wins_share_pct": null
+      "top3_wins_share_pct": NaN
     },
     {
       "rule": "Bearish + below intraday mean",
@@ -62,20 +62,20 @@
       "max_drawdown": -56868.76,
       "best_trade": -11690.65,
       "worst_trade": -25736.59,
-      "top3_wins_share_pct": null
+      "top3_wins_share_pct": NaN
     },
     {
       "rule": "Bearish + lower volatility",
-      "trades": 3,
-      "net_pnl": -9177.12,
-      "win_rate_pct": 33.33,
-      "profit_factor": 0.5119,
-      "expectancy": -3059.04,
-      "median_trade_pnl": -7110.28,
+      "trades": 4,
+      "net_pnl": 8824.63,
+      "win_rate_pct": 50.0,
+      "profit_factor": 1.4694,
+      "expectancy": 2206.16,
+      "median_trade_pnl": 1256.76,
       "max_drawdown": -18800.93,
-      "best_trade": 9623.81,
+      "best_trade": 18001.75,
       "worst_trade": -11690.65,
-      "top3_wins_share_pct": null
+      "top3_wins_share_pct": 313.05
     },
     {
       "rule": "Bearish + below intraday mean + lower volatility",
@@ -88,7 +88,7 @@
       "max_drawdown": -11690.65,
       "best_trade": -11690.65,
       "worst_trade": -11690.65,
-      "top3_wins_share_pct": null
+      "top3_wins_share_pct": NaN
     }
   ],
   "warning": "Recent 60-day intraday overlap is a small sample. Filters are fixed research hypotheses, not optimized trading signals.",
