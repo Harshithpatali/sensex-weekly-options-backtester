@@ -1,6 +1,6 @@
 strategy,trades,net_pnl,win_rate_pct,profit_factor,expectancy,sharpe_trade_annualized,max_drawdown,max_drawdown_pct,drawdown_basis,sample_warning
-ATM_PUT,125,-28779.06,29.6,0.9242,-230.23,0.1577,-65783.21,-65783.21,₹ one-lot cumulative P&L; percentage drawdown from compounded premium-return index (base 100; loss floored at -100%),
-OTM_PUT_1,125,-32409.96,28.8,0.9062,-259.28,0.1764,-62049.09,-62049.09,₹ one-lot cumulative P&L; percentage drawdown from compounded premium-return index (base 100; loss floored at -100%),
-OTM_CALL_1,125,-90480.75,26.4,0.7502,-723.85,-0.5065,-187098.07,-83835.44,₹ one-lot cumulative P&L; percentage drawdown from compounded premium-return index (base 100; loss floored at -100%),
-ATM_CALL,126,-94987.1,27.78,0.7609,-753.87,-0.5397,-193641.95,-89423.01,₹ one-lot cumulative P&L; percentage drawdown from compounded premium-return index (base 100; loss floored at -100%),
-ATM_STRADDLE,125,-121022.91,38.4,0.7452,-968.18,-0.438,-218527.52,-13203.63,₹ one-lot cumulative P&L; percentage drawdown from compounded premium-return index (base 100; loss floored at -100%),
+ATM_PUT,126,-32031.53,29.37,0.9163,-254.22,0.1434,-65783.21,-65783.21,₹ one-lot cumulative P&L; percentage drawdown from compounded premium-return index (base 100; loss floored at -100%),
+OTM_PUT_1,126,-36613.33,28.57,0.8953,-290.58,0.1575,-62049.09,-62049.09,₹ one-lot cumulative P&L; percentage drawdown from compounded premium-return index (base 100; loss floored at -100%),
+OTM_CALL_1,126,-95756.94,26.19,0.7394,-759.98,-0.5374,-187098.07,-83835.44,₹ one-lot cumulative P&L; percentage drawdown from compounded premium-return index (base 100; loss floored at -100%),
+ATM_CALL,127,-101103.61,27.56,0.7494,-796.09,-0.5743,-193641.95,-89423.01,₹ one-lot cumulative P&L; percentage drawdown from compounded premium-return index (base 100; loss floored at -100%),
+ATM_STRADDLE,126,-130391.9,38.1,0.7308,-1034.86,-0.4799,-218527.52,-13203.63,₹ one-lot cumulative P&L; percentage drawdown from compounded premium-return index (base 100; loss floored at -100%),
