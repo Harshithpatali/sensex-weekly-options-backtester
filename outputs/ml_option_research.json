@@ -2,10 +2,10 @@
   "status": "holdout_evaluated",
   "dataset": {
     "status": "ok",
-    "rows": 4413,
-    "entry_sessions": 746,
+    "rows": 4419,
+    "entry_sessions": 747,
     "date_start": "2023-05-17",
-    "date_end": "2026-12-03",
+    "date_end": "2026-12-04",
     "feature_count": 56,
     "features": [
       "ret_1",
@@ -72,8 +72,8 @@
       "OTM1"
     ],
     "side_counts": {
-      "PE": 2212,
-      "CE": 2201
+      "PE": 2215,
+      "CE": 2204
     },
     "target": "net option P&L after estimated costs > 0",
     "signal_timing": "all index, option-chain and model-derived Greek predictors are from the prior completed SENSEX session",
@@ -94,24 +94,24 @@
     "validation_start": "2026-01-02",
     "validation_end": "2026-06-19",
     "holdout_start": "2026-06-23",
-    "holdout_end": "2026-12-03"
+    "holdout_end": "2026-12-04"
   },
   "split_rows": {
     "train": 3063,
     "validation": 666,
-    "holdout": 672
+    "holdout": 678
   },
   "holdout_classification": {
-    "n": 672,
-    "positive_rate_pct": 40.03,
-    "accuracy_at_0_5": 0.497,
+    "n": 678,
+    "positive_rate_pct": 40.118,
+    "accuracy_at_0_5": 0.4971,
     "precision_at_0_5": 0.3838,
-    "recall_at_0_5": 0.4238,
-    "brier_score": 0.25497,
-    "roc_auc": 0.4908,
-    "pr_auc": 0.4105,
-    "pr_auc_baseline": 0.4003,
-    "pr_auc_lift_vs_prevalence": 1.0255
+    "recall_at_0_5": 0.4191,
+    "brier_score": 0.25485,
+    "roc_auc": 0.491,
+    "pr_auc": 0.411,
+    "pr_auc_baseline": 0.4012,
+    "pr_auc_lift_vs_prevalence": 1.0245
   },
   "holdout_strategy": {
     "threshold": 0.6,
@@ -125,7 +125,7 @@
     "median_return_pct": -13.4641,
     "max_drawdown_pnl": -45420.1,
     "max_drawdown_return_pct": -99.545,
-    "sharpe_annualized": 1.135
+    "sharpe_annualized": 1.13
   },
   "holdout_selection": "At most one highest-probability candidate per entry session; one-session holding period; no overlapping positions.",
   "drawdown_basis": "compounded premium-return index, base 100; per-trade loss floored at -100%; not a cash-account return",
