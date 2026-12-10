@@ -2,10 +2,10 @@
   "status": "holdout_evaluated",
   "dataset": {
     "status": "ok",
-    "rows": 4425,
-    "entry_sessions": 748,
+    "rows": 4431,
+    "entry_sessions": 749,
     "date_start": "2023-05-17",
-    "date_end": "2026-12-07",
+    "date_end": "2026-12-08",
     "feature_count": 56,
     "features": [
       "ret_1",
@@ -72,8 +72,8 @@
       "OTM1"
     ],
     "side_counts": {
-      "PE": 2218,
-      "CE": 2207
+      "PE": 2221,
+      "CE": 2210
     },
     "target": "net option P&L after estimated costs > 0",
     "signal_timing": "all index, option-chain and model-derived Greek predictors are from the prior completed SENSEX session",
@@ -90,42 +90,42 @@
   "minimum_validation_trades": 20,
   "split_dates": {
     "train_start": "2023-05-17",
-    "train_end": "2026-01-01",
-    "validation_start": "2026-01-05",
-    "validation_end": "2026-06-22",
-    "holdout_start": "2026-06-24",
-    "holdout_end": "2026-12-07"
+    "train_end": "2026-01-02",
+    "validation_start": "2026-01-06",
+    "validation_end": "2026-06-23",
+    "holdout_start": "2026-06-25",
+    "holdout_end": "2026-12-08"
   },
   "split_rows": {
-    "train": 3069,
+    "train": 3075,
     "validation": 666,
     "holdout": 678
   },
   "holdout_classification": {
     "n": 678,
-    "positive_rate_pct": 40.118,
-    "accuracy_at_0_5": 0.5,
-    "precision_at_0_5": 0.3849,
-    "recall_at_0_5": 0.4118,
-    "brier_score": 0.25518,
-    "roc_auc": 0.4872,
-    "pr_auc": 0.4074,
-    "pr_auc_baseline": 0.4012,
-    "pr_auc_lift_vs_prevalence": 1.0156
+    "positive_rate_pct": 39.823,
+    "accuracy_at_0_5": 0.5118,
+    "precision_at_0_5": 0.393,
+    "recall_at_0_5": 0.4148,
+    "brier_score": 0.25413,
+    "roc_auc": 0.4925,
+    "pr_auc": 0.4073,
+    "pr_auc_baseline": 0.3982,
+    "pr_auc_lift_vs_prevalence": 1.0227
   },
   "holdout_strategy": {
     "threshold": 0.6,
-    "trades": 17,
-    "sessions": 17,
-    "net_pnl": 50459.26,
-    "profit_factor": 1.8911,
-    "expectancy_pnl": 2968.19,
-    "expectancy_return_pct": 19.6817,
-    "win_rate_pct": 47.06,
-    "median_return_pct": -4.2112,
+    "trades": 18,
+    "sessions": 18,
+    "net_pnl": 48086.37,
+    "profit_factor": 1.815,
+    "expectancy_pnl": 2671.47,
+    "expectancy_return_pct": 18.2641,
+    "win_rate_pct": 44.44,
+    "median_return_pct": -5.023,
     "max_drawdown_pnl": -40880.01,
     "max_drawdown_return_pct": -99.374,
-    "sharpe_annualized": 1.2339
+    "sharpe_annualized": 1.2121
   },
   "holdout_selection": "At most one highest-probability candidate per entry session; one-session holding period; no overlapping positions.",
   "drawdown_basis": "compounded premium-return index, base 100; per-trade loss floored at -100%; not a cash-account return",
