@@ -1,16 +1,16 @@
 {
   "index_rows": 883,
-  "options_rows": 362203,
+  "options_rows": 362812,
   "warnings": [
     "Missing or negative option closes: 7207",
-    "Zero or missing-volume option rows: 60136",
+    "Zero or missing-volume option rows: 60262",
     "Only 127 of 199 matured expiries have both CE/PE entry and exit observations."
   ],
   "errors": [],
   "index_start": "2023-05-15",
   "index_end": "2026-12-14",
   "options_start": "2023-05-15",
-  "options_end": "2026-12-14",
+  "options_end": "2026-12-15",
   "expiries": 207,
   "expiry_list_sample": [
     "2023-05-19",
@@ -25,12 +25,12 @@
     "2023-07-14"
   ],
   "option_type_counts": {
-    "CE": 186317,
-    "PE": 175886
+    "CE": 186611,
+    "PE": 176201
   },
   "missing_lot_size_rows": 0,
   "duplicate_contract_samples": 0,
-  "option_trading_days": 885,
+  "option_trading_days": 886,
   "index_sessions_in_option_range": 883,
   "option_session_coverage_pct": 100.0,
   "missing_option_sessions": [],
@@ -4017,11 +4017,11 @@
     },
     {
       "expiry_date": "2026-12-17",
-      "trade_days": 26,
-      "call_rows": 816,
-      "put_rows": 761,
-      "call_contracts": 123,
-      "put_contracts": 135,
+      "trade_days": 27,
+      "call_rows": 939,
+      "put_rows": 904,
+      "call_contracts": 124,
+      "put_contracts": 143,
       "usable_call_strikes": 122,
       "usable_put_strikes": 135,
       "expected_entry_session": "2026-12-14",
@@ -4033,15 +4033,15 @@
       "matured_expiry": false,
       "complete_for_backtest": false,
       "first_observation": "2026-11-06",
-      "last_observation": "2026-12-14"
+      "last_observation": "2026-12-15"
     },
     {
       "expiry_date": "2026-12-24",
-      "trade_days": 25,
-      "call_rows": 264,
-      "put_rows": 527,
-      "call_contracts": 51,
-      "put_contracts": 62,
+      "trade_days": 26,
+      "call_rows": 326,
+      "put_rows": 595,
+      "call_contracts": 64,
+      "put_contracts": 69,
       "usable_call_strikes": 49,
       "usable_put_strikes": 61,
       "expected_entry_session": "2026-12-14",
@@ -4053,13 +4053,13 @@
       "matured_expiry": false,
       "complete_for_backtest": false,
       "first_observation": "2026-11-06",
-      "last_observation": "2026-12-14"
+      "last_observation": "2026-12-15"
     },
     {
       "expiry_date": "2026-12-31",
-      "trade_days": 102,
-      "call_rows": 1426,
-      "put_rows": 1350,
+      "trade_days": 103,
+      "call_rows": 1520,
+      "put_rows": 1435,
       "call_contracts": 94,
       "put_contracts": 85,
       "usable_call_strikes": 94,
@@ -4073,15 +4073,15 @@
       "matured_expiry": false,
       "complete_for_backtest": false,
       "first_observation": "2026-07-20",
-      "last_observation": "2026-12-14"
+      "last_observation": "2026-12-15"
     },
     {
       "expiry_date": "2027-01-07",
-      "trade_days": 15,
-      "call_rows": 26,
-      "put_rows": 22,
-      "call_contracts": 7,
-      "put_contracts": 8,
+      "trade_days": 16,
+      "call_rows": 33,
+      "put_rows": 33,
+      "call_contracts": 8,
+      "put_contracts": 12,
       "usable_call_strikes": 6,
       "usable_put_strikes": 7,
       "expected_entry_session": "2026-12-14",
@@ -4093,15 +4093,15 @@
       "matured_expiry": false,
       "complete_for_backtest": false,
       "first_observation": "2026-11-23",
-      "last_observation": "2026-12-14"
+      "last_observation": "2026-12-15"
     },
     {
       "expiry_date": "2027-01-28",
-      "trade_days": 26,
-      "call_rows": 2,
-      "put_rows": 47,
-      "call_contracts": 1,
-      "put_contracts": 5,
+      "trade_days": 27,
+      "call_rows": 7,
+      "put_rows": 55,
+      "call_contracts": 5,
+      "put_contracts": 10,
       "usable_call_strikes": 1,
       "usable_put_strikes": 3,
       "expected_entry_session": "2026-12-14",
@@ -4113,12 +4113,12 @@
       "matured_expiry": false,
       "complete_for_backtest": false,
       "first_observation": "2026-11-06",
-      "last_observation": "2026-12-14"
+      "last_observation": "2026-12-15"
     },
     {
       "expiry_date": "2027-03-25",
-      "trade_days": 92,
-      "call_rows": 92,
+      "trade_days": 93,
+      "call_rows": 93,
       "put_rows": 0,
       "call_contracts": 1,
       "put_contracts": 0,
@@ -4133,12 +4133,12 @@
       "matured_expiry": false,
       "complete_for_backtest": false,
       "first_observation": "2026-08-03",
-      "last_observation": "2026-12-14"
+      "last_observation": "2026-12-15"
     },
     {
       "expiry_date": "2027-09-30",
-      "trade_days": 15,
-      "call_rows": 15,
+      "trade_days": 16,
+      "call_rows": 16,
       "put_rows": 0,
       "call_contracts": 1,
       "put_contracts": 0,
@@ -4153,12 +4153,12 @@
       "matured_expiry": false,
       "complete_for_backtest": false,
       "first_observation": "2026-11-23",
-      "last_observation": "2026-12-14"
+      "last_observation": "2026-12-15"
     },
     {
       "expiry_date": "2027-12-30",
-      "trade_days": 30,
-      "call_rows": 30,
+      "trade_days": 31,
+      "call_rows": 31,
       "put_rows": 0,
       "call_contracts": 1,
       "put_contracts": 0,
@@ -4173,7 +4173,7 @@
       "matured_expiry": false,
       "complete_for_backtest": false,
       "first_observation": "2026-11-02",
-      "last_observation": "2026-12-14"
+      "last_observation": "2026-12-15"
     }
   ],
   "completed_expiry_count": 199,
