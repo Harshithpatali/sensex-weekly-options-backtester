@@ -2,10 +2,10 @@
   "status": "holdout_evaluated",
   "dataset": {
     "status": "ok",
-    "rows": 4449,
-    "entry_sessions": 752,
+    "rows": 4461,
+    "entry_sessions": 754,
     "date_start": "2023-05-17",
-    "date_end": "2026-12-11",
+    "date_end": "2026-12-15",
     "feature_count": 56,
     "features": [
       "ret_1",
@@ -72,8 +72,8 @@
       "OTM1"
     ],
     "side_counts": {
-      "PE": 2230,
-      "CE": 2219
+      "PE": 2236,
+      "CE": 2225
     },
     "target": "net option P&L after estimated costs > 0",
     "signal_timing": "all index, option-chain and model-derived Greek predictors are from the prior completed SENSEX session",
@@ -84,48 +84,48 @@
     "RANDOM_FOREST",
     "HIST_GRADIENT_BOOSTING"
   ],
-  "selected_model": "LOGISTIC_REGRESSION",
+  "selected_model": "HIST_GRADIENT_BOOSTING",
   "selected_probability_threshold": 0.6,
   "selection_rule": "Choose the classifier with the highest validation one-trade-per-session expectancy return, subject to at least the configured number of validation trades. The threshold is selected from the predeclared grid. The final holdout is not used for model or threshold selection.",
   "minimum_validation_trades": 20,
   "split_dates": {
     "train_start": "2023-05-17",
-    "train_end": "2026-01-06",
-    "validation_start": "2026-01-08",
-    "validation_end": "2026-06-29",
-    "holdout_start": "2026-07-01",
-    "holdout_end": "2026-12-11"
+    "train_end": "2026-01-07",
+    "validation_start": "2026-01-09",
+    "validation_end": "2026-06-30",
+    "holdout_start": "2026-07-02",
+    "holdout_end": "2026-12-15"
   },
   "split_rows": {
-    "train": 3087,
+    "train": 3093,
     "validation": 672,
-    "holdout": 678
+    "holdout": 684
   },
   "holdout_classification": {
-    "n": 678,
-    "positive_rate_pct": 39.381,
-    "accuracy_at_0_5": 0.5103,
-    "precision_at_0_5": 0.381,
-    "recall_at_0_5": 0.3895,
-    "brier_score": 0.25346,
-    "roc_auc": 0.4947,
-    "pr_auc": 0.4035,
-    "pr_auc_baseline": 0.3938,
-    "pr_auc_lift_vs_prevalence": 1.0246
+    "n": 684,
+    "positive_rate_pct": 39.035,
+    "accuracy_at_0_5": 0.5117,
+    "precision_at_0_5": 0.1683,
+    "recall_at_0_5": 0.0637,
+    "brier_score": 0.26648,
+    "roc_auc": 0.4483,
+    "pr_auc": 0.3377,
+    "pr_auc_baseline": 0.3904,
+    "pr_auc_lift_vs_prevalence": 0.8651
   },
   "holdout_strategy": {
     "threshold": 0.6,
-    "trades": 18,
-    "sessions": 18,
-    "net_pnl": 52055.07,
-    "profit_factor": 1.9459,
-    "expectancy_pnl": 2891.95,
-    "expectancy_return_pct": 21.0762,
-    "win_rate_pct": 44.44,
-    "median_return_pct": -5.023,
-    "max_drawdown_pnl": -36911.31,
-    "max_drawdown_return_pct": -97.939,
-    "sharpe_annualized": 1.4236
+    "trades": 15,
+    "sessions": 15,
+    "net_pnl": -46275.21,
+    "profit_factor": 0.1892,
+    "expectancy_pnl": -3085.01,
+    "expectancy_return_pct": -55.2417,
+    "win_rate_pct": 13.33,
+    "median_return_pct": -66.717,
+    "max_drawdown_pnl": -46294.48,
+    "max_drawdown_return_pct": -100.0,
+    "sharpe_annualized": -4.9333
   },
   "holdout_selection": "At most one highest-probability candidate per entry session; one-session holding period; no overlapping positions.",
   "drawdown_basis": "compounded premium-return index, base 100; per-trade loss floored at -100%; not a cash-account return",
