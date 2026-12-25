@@ -1,6 +1,6 @@
 strategy,description,trades,net_pnl,win_rate_pct,profit_factor,max_drawdown,max_drawdown_pct,drawdown_basis,avg_trade_pnl,max_loss
-ATM_PUT,Buy nearest-ATM put,128,-32121.34,29.69,0.917,-65783.21,-100.0,compounded one-lot premium-return index (base 100; per-trade loss floored at -100%),-250.95,-13668.41
-OTM_PUT_1,Buy one strike-step OTM put,128,-37042.81,28.91,0.895,-62370.61,-100.0,compounded one-lot premium-return index (base 100; per-trade loss floored at -100%),-289.4,-13119.2
-OTM_CALL_1,Buy one strike-step OTM call,128,-108140.05,25.78,0.715,-187098.07,-100.0,compounded one-lot premium-return index (base 100; per-trade loss floored at -100%),-844.84,-9510.82
-ATM_CALL,Buy nearest-ATM call,129,-114967.23,27.13,0.724,-193641.95,-100.0,compounded one-lot premium-return index (base 100; per-trade loss floored at -100%),-891.22,-10411.16
-ATM_STRADDLE,Buy ATM call + ATM put,128,-144345.33,37.5,0.71,-218527.52,-100.0,compounded one-lot premium-return index (base 100; per-trade loss floored at -100%),-1127.7,-17806.54
+ATM_PUT,Buy nearest-ATM put,129,-20109.72,30.23,0.948,-65783.21,-100.0,compounded one-lot premium-return index (base 100; per-trade loss floored at -100%),-155.89,-13668.41
+OTM_PUT_1,Buy one strike-step OTM put,129,-26138.19,29.46,0.926,-62370.61,-100.0,compounded one-lot premium-return index (base 100; per-trade loss floored at -100%),-202.62,-13119.2
+OTM_CALL_1,Buy one strike-step OTM call,129,-111826.63,25.58,0.708,-187098.07,-100.0,compounded one-lot premium-return index (base 100; per-trade loss floored at -100%),-866.87,-9510.82
+ATM_CALL,Buy nearest-ATM call,130,-119547.15,26.92,0.717,-193641.95,-100.0,compounded one-lot premium-return index (base 100; per-trade loss floored at -100%),-919.59,-10411.16
+ATM_STRADDLE,Buy ATM call + ATM put,129,-136913.63,37.98,0.725,-218527.52,-100.0,compounded one-lot premium-return index (base 100; per-trade loss floored at -100%),-1061.35,-17806.54
