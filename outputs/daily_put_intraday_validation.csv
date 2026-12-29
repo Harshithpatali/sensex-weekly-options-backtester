@@ -1,7 +1,7 @@
 rule,trades,net_pnl,win_rate_pct,profit_factor,expectancy,median_trade_pnl,max_drawdown,best_trade,worst_trade,top3_wins_share_pct
-Baseline — every ATM Put,12,13323.05,50.0,1.6252,1110.25,-227.22,-13608.69,12828.87,-7873.5,203.03
-Bearish session,8,14852.83,62.5,1.9777,1856.6,1924.75,-12569.85,12828.87,-7873.5,176.36
-Close below intraday mean,7,6983.76,57.14,1.5201,997.68,404.32,-12569.85,12828.87,-7873.5,286.49
-Bearish + below intraday mean,6,7842.53,66.67,1.6239,1307.09,1924.75,-12569.85,12828.87,-7873.5,255.12
-Bearish + lower volatility,5,30044.06,100.0,,6008.81,3734.02,0.0,12828.87,404.32,87.19
-Bearish + below intraday mean + lower volatility,4,20412.38,100.0,,5103.1,3589.6,0.0,12828.87,404.32,98.02
+Baseline — every ATM Put,12,7524.99,50.0,1.2776,627.08,-317.26,-13608.69,12828.87,-7873.5,359.47
+Bearish session,9,8196.0,55.56,1.3751,910.67,404.32,-12569.85,12828.87,-7873.5,319.6
+Close below intraday mean,7,1185.7,57.14,1.0617,169.39,404.32,-12569.85,12828.87,-7873.5,1687.45
+Bearish + below intraday mean,7,1185.7,57.14,1.0617,169.39,404.32,-12569.85,12828.87,-7873.5,1687.45
+Bearish + lower volatility,6,25347.71,83.33,6.3973,4224.62,3589.6,-4696.35,12828.87,-4696.35,103.34
+Bearish + below intraday mean + lower volatility,5,15716.03,80.0,4.3464,3143.21,3445.17,-4696.35,12828.87,-4696.35,127.31
