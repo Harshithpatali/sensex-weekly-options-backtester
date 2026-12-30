@@ -2,10 +2,10 @@
   "status": "holdout_evaluated",
   "dataset": {
     "status": "ok",
-    "rows": 4503,
-    "entry_sessions": 761,
+    "rows": 4509,
+    "entry_sessions": 762,
     "date_start": "2023-05-17",
-    "date_end": "2026-12-24",
+    "date_end": "2026-12-28",
     "feature_count": 56,
     "features": [
       "ret_1",
@@ -72,8 +72,8 @@
       "OTM1"
     ],
     "side_counts": {
-      "PE": 2257,
-      "CE": 2246
+      "PE": 2260,
+      "CE": 2249
     },
     "target": "net option P&L after estimated costs > 0",
     "signal_timing": "all index, option-chain and model-derived Greek predictors are from the prior completed SENSEX session",
@@ -90,28 +90,28 @@
   "minimum_validation_trades": 20,
   "split_dates": {
     "train_start": "2023-05-17",
-    "train_end": "2026-01-16",
-    "validation_start": "2026-01-20",
-    "validation_end": "2026-07-08",
-    "holdout_start": "2026-07-10",
-    "holdout_end": "2026-12-24"
+    "train_end": "2026-01-19",
+    "validation_start": "2026-01-21",
+    "validation_end": "2026-07-09",
+    "holdout_start": "2026-07-13",
+    "holdout_end": "2026-12-28"
   },
   "split_rows": {
-    "train": 3123,
+    "train": 3129,
     "validation": 678,
     "holdout": 690
   },
   "holdout_classification": {
     "n": 690,
-    "positive_rate_pct": 39.13,
-    "accuracy_at_0_5": 0.5145,
-    "precision_at_0_5": 0.3725,
-    "recall_at_0_5": 0.3519,
-    "brier_score": 0.25376,
-    "roc_auc": 0.4886,
-    "pr_auc": 0.3888,
-    "pr_auc_baseline": 0.3913,
-    "pr_auc_lift_vs_prevalence": 0.9937
+    "positive_rate_pct": 38.696,
+    "accuracy_at_0_5": 0.513,
+    "precision_at_0_5": 0.3647,
+    "recall_at_0_5": 0.3483,
+    "brier_score": 0.25369,
+    "roc_auc": 0.4847,
+    "pr_auc": 0.3841,
+    "pr_auc_baseline": 0.387,
+    "pr_auc_lift_vs_prevalence": 0.9927
   },
   "holdout_strategy": {
     "threshold": 0.6,
