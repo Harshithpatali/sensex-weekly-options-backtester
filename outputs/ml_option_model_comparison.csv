@@ -1,4 +1,4 @@
 model,validation_n,validation_positive_rate_pct,validation_accuracy_at_0_5,validation_precision_at_0_5,validation_recall_at_0_5,validation_brier_score,validation_roc_auc,validation_pr_auc,validation_pr_auc_baseline,validation_pr_auc_lift_vs_prevalence,validation_selected_trades,validation_selected_expectancy_return_pct,validation_selected_profit_factor,validation_threshold,validation_selection_status
-LOGISTIC_REGRESSION,678,39.086,0.5162,0.4,0.4755,0.25732,0.5298,0.4256,0.3909,1.0888,24,17.5104,1.3176,0.6,eligible
-HIST_GRADIENT_BOOSTING,678,39.086,0.5664,0.4142,0.2642,0.25658,0.5201,0.4328,0.3909,1.1073,34,8.2052,0.9204,0.55,eligible
-RANDOM_FOREST,678,39.086,0.5088,0.3571,0.3208,0.24843,0.4838,0.3651,0.3909,0.9342,54,-31.788,0.2892,0.5,eligible
+LOGISTIC_REGRESSION,684,39.181,0.5146,0.4,0.4776,0.25737,0.5291,0.4257,0.3918,1.0864,24,17.5104,1.3176,0.6,eligible
+HIST_GRADIENT_BOOSTING,684,39.181,0.5658,0.4142,0.2612,0.25606,0.5231,0.435,0.3918,1.1102,34,8.2052,0.9204,0.55,eligible
+RANDOM_FOREST,684,39.181,0.5088,0.3571,0.3172,0.24851,0.4828,0.3654,0.3918,0.9326,54,-31.788,0.2892,0.5,eligible

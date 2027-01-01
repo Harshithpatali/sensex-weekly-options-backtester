@@ -16,13 +16,13 @@
   "train_start": "2023-05-17",
   "train_end": "2026-01-21",
   "holdout_start": "2026-01-22",
-  "holdout_end": "2026-12-29",
-  "distinct_entry_sessions": 763,
+  "holdout_end": "2026-12-30",
+  "distinct_entry_sessions": 764,
   "base_strategies_tested": 7,
   "risk_rules_per_base_strategy": 41,
   "total_variants_including_baselines": 294,
   "monthly_rows": 12642,
-  "base_trade_count": 4740,
+  "base_trade_count": 4747,
   "option_ohlc_coverage_pct": 100.0,
   "approved_candidate_count": 0,
   "top_training_ranked_strategy": {
@@ -30,14 +30,14 @@
     "train_net_pnl": 10309.32,
     "train_aggregate_pf": 1.058466952863463,
     "train_target_hit_pct": 55.56,
-    "holdout_net_pnl": -108133.84,
-    "holdout_aggregate_pf": 0.4731877749761123,
+    "holdout_net_pnl": -109051.49,
+    "holdout_aggregate_pf": 0.4710817382660079,
     "holdout_target_hit_pct": 28.57
   },
   "approved_candidates": [],
   "exit_reason_counts_top_ranked": {
     "STOP_GAP": 8,
-    "STOP_LOSS": 103,
+    "STOP_LOSS": 104,
     "EOD": 90
   },
   "warning": "A passing backtest is not a guaranteed monthly return. Daily OHLC cannot reveal the exact intraday order of price extremes; the conservative stop-first rule is applied when both levels are touched. Results depend on historical data quality and estimated execution costs."
